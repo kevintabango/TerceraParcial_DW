@@ -1,0 +1,101 @@
+/* Estilos para el login consultorio médico */
+
+/* Estilo general del cuerpo (body) de la página: fondo azul muy suave y fuente legible */
+body {
+    background-color: #e3f2fd; /* azul muy suave para fondo */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor principal del formulario de login */
+.login-container {
+    max-width: 400px; /* ancho máximo */
+    width: 100%; /* ancho 100% dentro del padre */
+    margin: auto; /* centrado horizontal */
+    margin-top: 5vh; /* margen superior relativo a la altura de la ventana */
+    background: #fff; /* fondo blanco */
+    border-radius: 12px; /* bordes redondeados */
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.15); /* sombra ligera azul */
+    padding: 30px 25px; /* espacio interno */
+}
+
+/* Estilo del encabezado del login (título) */
+.login-header h2 {
+    font-weight: 700; /* texto en negrita */
+    color: #007bff; /* azul vibrante */
+    letter-spacing: 1px; /* espacio entre letras */
+    text-align: center; /* centrado de texto */
+    margin-bottom: 30px; /* espacio abajo */
+}
+
+/* Etiquetas de los campos del formulario */
+label.form-label {
+    font-weight: 600; /* semi-negrita */
+    color: #34495e; /* color gris oscuro */
+}
+
+/* Estilo de los campos de entrada (inputs) */
+.form-control {
+    border-radius: 8px; /* bordes ligeramente redondeados */
+    border: 1.5px solid #b0c4de; /* borde azul grisáceo */
+    padding: 10px 12px; /* espacio interno */
+    transition: border-color 0.3s ease; /* transición suave para cambio de borde */
+}
+
+/* Estilo cuando el campo de entrada está enfocado */
+.form-control:focus {
+    border-color: #007bff; /* cambio de borde a azul vibrante */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.4); /* sombra azul difusa */
+    outline: none; /* eliminar borde por defecto */
+}
+
+/* Botón personalizado */
+.btn-custom {
+    background-color: #007bff; /* fondo azul */
+    border-color: #007bff; /* borde azul */
+    font-weight: 600; /* semi-negrita */
+    border-radius: 8px; /* bordes redondeados */
+    padding: 12px 0; /* alto del botón */
+    transition: background-color 0.3s ease; /* transición suave para el fondo */
+    color: white; /* texto blanco */
+}
+
+/* Efectos al pasar el mouse o enfocar el botón */
+.btn-custom:hover,
+.btn-custom:focus {
+    background-color: #0056b3; /* azul más oscuro */
+    border-color: #0056b3; /* borde del mismo color */
+    box-shadow: 0 0 8px rgba(0, 86, 179, 0.7); /* sombra azul intensa */
+    outline: none; /* sin contorno */
+    color: white; /* texto blanco */
+}
+
+/* Estilo para mensajes de alerta con fondo rojo o contenido de error */
+.alert-danger {
+    border-radius: 8px; /* bordes redondeados */
+    font-weight: 600; /* semi-negrita */
+}
+
+/* Contenedor del icono, centrado y con margen inferior */
+.icon-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Estilo del icono con clase bi-heart-pulse */
+.bi-heart-pulse {
+    font-size: 60px; /* tamaño grande */
+    color: #007bff; /* azul vibrante */
+    opacity: 0.85; /* ligera transparencia */
+}
+
+/* Estilos responsivos para pantallas pequeñas (máximo 480px ancho) */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 25px 20px; /* menos padding */
+        margin-top: 3vh; /* menos margen superior */
+    }
+
+    .login-header h2 {
+        font-size: 1.5rem; /* tamaño de fuente más pequeño */
+    }
+}

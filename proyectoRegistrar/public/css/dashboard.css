@@ -1,0 +1,53 @@
+/* Estilo general para el cuerpo (body) de la página */
+body {
+    background-color: #f8f9fa; /* color de fondo muy claro, típico de Bootstrap para fondo plano y limpio */
+    padding-top: 70px; /* espacio superior para dar lugar a un navbar fijo o separación del contenido principal */
+}
+
+/* Estilos personalizados para la barra de navegación */
+.navbar-custom {
+    background-color: #007bff; /* fondo azul vibrante para la navbar */
+}
+
+/* Texto y botones dentro de la navbar personalizada */
+.navbar-custom .navbar-brand,
+.navbar-custom .btn {
+    color: #fff; /* texto y botones en blanco para buen contraste sobre el fondo azul */
+}
+
+/* Contenedor principal para un formulario */
+.form-container {
+    max-width: 350px; /* ancho máximo del formulario para no ser muy ancho */
+    margin: 30px auto; /* margen superior e inferior de 30px y centrado horizontal */
+    padding: 20px; /* espacio interno para separar contenido de los bordes */
+    border-radius: 12px; /* bordes redondeados para estilo suave */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* sombra muy sutil para dar profundidad */
+    background-color: white; /* fondo blanco para el panel del formulario */
+    font-size: 0.9rem; /* tamaño de fuente ligeramente pequeño para buena legibilidad */
+}
+
+/* Estilo del título dentro del formulario */
+.form-container h4 {
+    font-size: 1.1rem; /* tamaño un poco más grande para destacar el título */
+    margin-bottom: 20px; /* espacio abajo para separar del contenido siguiente */
+}
+
+/* Estilo general para los campos del formulario */
+.form-control {
+    font-size: 0.85rem; /* tamaño de fuente pequeño para inputs */
+    padding: 6px 10px; /* espacio interno para que el texto no quede pegado a los bordes */
+}
+
+/* Estilo para botones personalizados */
+.btn-custom {
+    font-size: 0.85rem; /* tamaño de texto pequeño */
+    padding: 6px; /* espacio interno pequeño para un botón compacto */
+    background-color: #007bff; /* fondo azul vibrante */
+    color: white; /* texto blanco */
+    border: none; /* sin borde visible */
+}
+
+/* Efecto hover para los botones personalizados */
+.btn-custom:hover {
+    background-color: #0056b3; /* azul más oscuro al pasar el mouse para indicar interactividad */
+}

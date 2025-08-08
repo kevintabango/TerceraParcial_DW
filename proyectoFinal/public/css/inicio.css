@@ -1,0 +1,59 @@
+/* Estilo general del cuerpo de la página */
+body {
+    font-family: 'Roboto', sans-serif; 
+    background-color: #f4f6f9;        
+}
+
+/* Contenedor del formulario */
+.form-container {
+    margin-top: 30px;     
+    max-width: 450px;      
+}
+
+/* Tarjeta que contiene contenido (formulario, tabla, etc.) */
+.card {
+    border: none;                                               
+    border-radius: 12px;                                        
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);                
+    background-color: #fff;                                    
+    padding: 1rem;                                             
+}
+
+/* Títulos dentro del formulario */
+h2 {
+    font-weight: 600;       /* Grosor del texto más fuerte que normal */
+    font-size: 1.3rem;      /* Tamaño del texto */
+    margin-bottom: 1rem;    /* Espaciado inferior */
+}
+
+/* Etiquetas de los campos del formulario */
+.form-label {
+    font-weight: 500;          
+    font-size: 0.9rem;          
+    margin-bottom: 0.25rem;     
+}
+
+/* Campos de entrada y listas desplegables */
+.form-control,
+.form-select {
+    padding: 0.3rem 0.6rem;     
+    font-size: 0.9rem;          /
+}
+
+/* Botón primario (azul) */
+.btn-primary {
+    background-color: #007bff;  /* Azul Bootstrap */
+    border: none;               /* Elimina el borde */
+    padding: 0.4rem 1rem;       /* Espaciado interno vertical y horizontal */
+    font-size: 0.9rem;          /* Tamaño de fuente más pequeño */
+}
+
+/* Efecto hover para el botón primario */
+.btn-primary:hover {
+    background-color: #0056b3;  /* Azul más oscuro al pasar el cursor */
+}
+
+/* Estilo de las alertas (mensajes de error, éxito, etc.) */
+.alert {
+    border-radius: 6px;        
+}
